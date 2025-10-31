@@ -1,0 +1,21 @@
+[project]
+name = "trading-robo"
+version = "0.1.0"
+description = "Demo crypto trading bot with news-driven risk management"
+authors = ["Trading Robo Maintainers <maintainers@example.com>"]
+requires-python = ">=3.10"
+dependencies = [
+    "ccxt>=4.1.0",
+    "numpy>=1.24",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+dev = [
+    "black>=24.3",
+    "mypy>=1.8",
+]
+
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
